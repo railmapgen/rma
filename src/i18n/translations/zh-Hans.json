@@ -42,7 +42,7 @@
             "disabledScaleOptionsWorkarounds": "可能的解决方法包括使用此CLI工具从svg生成图片：",
             "shareInfo1": "我将在分享此图片时附上",
             "shareInfo2": "及其链接。",
-            "termsAndConditions": "条款和条件",
+            "termsAndConditions": "条款及细则",
             "termsAndConditionsInfo": "我同意",
             "period": "。",
             "confirm": "下载"
@@ -71,7 +71,7 @@
             }
         },
         "audioTask": {
-            "title": "声音任务",
+            "title": "音频任务",
             "desc": "我们致力于生成最自然的报站广播。为此，我们基于大量样本进行深度训练。欢迎体验由最新机器学习大模型提供的高质量广播！",
             "note1": "请注意目前仅提供上海样式的报站广播。",
             "note2": "由于算力限制，提交任务后请耐心等待，我们将尽力在7天内处理完毕。",
@@ -90,13 +90,13 @@
             },
             "report1": "生成的广播遇到问题？",
             "report2": "创建一个GitHub的议题。",
-            "report3": "我们将在确认后全额返还点数。",
+            "report3": "我们将在确认后全额返还积分。",
             "freeInternet1": "我们相信自由开放的互联网。您也可以",
             "freeInternet2": "下载原始文本",
             "freeInternet3": "并在您喜欢的声音提供商中使用 :)",
             "redeem": {
-                "title": "点数兑换",
-                "desc": "您可以使用点数兑换音频生成服务。CDKey可在以下平台购买：",
+                "title": "积分兑换",
+                "desc": "您可以使用积分兑换音频生成服务。兑换码可在以下平台购买：",
                 "input": "在此输入兑换码",
                 "redeem": "兑换"
             },
@@ -105,27 +105,33 @@
                 "content1": "这将从当前项目创建一个新任务。",
                 "content2": "预计消耗的积分为",
                 "content3": "实际使用的积分以服务器为准。",
-                "content4": "您可以在处理前取消任务以获得全额的点数返还。",
+                "content4": "您可以在处理前取消任务以获得全额的积分返还。",
                 "create": "创建新任务"
+            },
+            "status": {
+                "CANCELLED": "已取消",
+                "COMPLETED": "已完成",
+                "CREATED": "已创建",
+                "FAILED": "失败",
+                "PROCESSING": "处理中"
             }
-        }
+        },
+        "popoverBody": "这是测试环境，用于测试最新版地铁线路图放送机。",
+        "popoverHeader": "您正在浏览 {{environment}} 环境！"
     },
-
     "stationVariants": {
         "title": "车站变体",
         "baseVariant": "基础变体"
     },
-
     "welcome": {
         "title": "欢迎来到地铁线路图放送机",
-        "desc": "在这里，您可以制作并生成专属于你的地铁线路走字屏和报站！",
+        "desc": "在这里，您可以制作并生成专属于您的地铁线路走字屏和报站！",
         "steps": "🚇 简单三步完成创作",
         "step1": "右上角导入来自地铁线路图生成器的作品",
         "step2": "修改诸如开门方向等的细节",
         "step3": "点击右上角的播放预览报站音",
         "start": "我们给你准备好了示例作品，关闭窗口后尽情体验吧 :)"
     },
-
     "import": {
         "title": "导入地铁线路图生成器作品",
         "goodToGo": "一切就绪！立即导入此地铁线路图生成器作品。",
@@ -137,5 +143,11 @@
             "direct": "直达列车"
         },
         "import": "导入"
-    }
+    },
+    "Cancel Task": "取消任务",
+    "Close": "关闭",
+    "Download Audio": "下载音频",
+    "Help": "帮助",
+    "Pause audio": "暂停音频",
+    "Preview audio": "试听音频"
 }
