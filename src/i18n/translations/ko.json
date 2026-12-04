@@ -11,8 +11,8 @@
             "contactUs": "문의하기",
             "github": "프로젝트 저장소",
             "githubContent": "무슨 문제라도 있나요? 여기서 문제를 검색하거나 제기하십시오!",
-            "slack": "Slack 그룹",
-            "slackContent": "이 Slack 채널에서 채팅하세요!"
+            "zulip": "Zulip 커뮤니티",
+            "zulipContent": "Zulip에서 커뮤니티에 참여하세요!"
         },
         "donation": {
             "title": "기부",
