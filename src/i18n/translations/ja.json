@@ -11,8 +11,8 @@
             "contactUs": "お問い合わせ",
             "github": "計画保管庫",
             "githubContent": "問題が発生した場合は、ここで検索するか課題を作成してください。",
-            "slack": "Slack 群",
-            "slackContent": "これらの Slack 連絡室で議論しましょう！"
+            "zulip": "Zulip 交流圏",
+            "zulipContent": "Zulip で交流圏に参加しましょう！"
         },
         "donation": {
             "title": "寄付",
