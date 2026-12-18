@@ -11,7 +11,7 @@
         "@chakra-ui/react": "^2.10.5",
         "@emotion/react": "^11.14.0",
         "@emotion/styled": "^11.14.0",
-        "@railmapgen/rmg-components": "^10.1.11",
+        "@railmapgen/rmg-components": "^10.1.19",
         "@railmapgen/rmg-palette-resources": "^2.2.5",
         "@railmapgen/rmg-runtime": "^13.3.0",
         "@railmapgen/rmg-translate": "^3.5.5",
