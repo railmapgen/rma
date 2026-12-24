@@ -1,7 +1,7 @@
 import { Heading, IconButton, Menu, MenuButton, MenuItem, MenuList, Wrap, WrapItem } from '@chakra-ui/react';
 import { RmgEnvBadge, RmgWindowHeader, useReadyConfig } from '@railmapgen/rmg-components';
 import rmgRuntime, { RmgEnv } from '@railmapgen/rmg-runtime';
-import { LANGUAGE_NAMES } from '@railmapgen/rmg-translate';
+import { LANGUAGE_NAMES, OPTIONAL_LANGUAGES, SUPPORTED_LANGUAGES } from '@railmapgen/rmg-translate';
 import type { LanguageCode } from '@railmapgen/rmg-translate';
 import React from 'react';
 import { Trans, useTranslation } from 'react-i18next';
@@ -88,7 +88,8 @@ export default function WindowHeader() {
                         <Menu>
                             <MenuButton as={IconButton} icon={<MdTranslate />} variant="ghost" size="sm" />
                             <MenuList>
-                                {(['en', 'zh-Hans', 'zh-Hant', 'ja', 'ko'] as LanguageCode[]).map(lang => (
+                                {/* Derive standalone switcher options from rmg-translate constants so new languages appear without hardcoding a duplicate list here. */}
+                                {[...SUPPORTED_LANGUAGES, ...OPTIONAL_LANGUAGES].map(lang => (
                                     <MenuItem key={lang} onClick={() => handleChangeLanguage(lang)}>
                                         {LANGUAGE_NAMES[lang][lang]}
                                     </MenuItem>
