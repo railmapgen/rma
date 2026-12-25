@@ -1,0 +1,153 @@
+{
+    "header": {
+        "about": {
+            "title": "Acerca de",
+            "rma": "Anunciador ferroviario",
+            "railmapgen": "Un proyecto del Kit de planos ferroviarios",
+            "desc": "",
+            "contributors": "Colaboradores",
+            "content1": "reflexion,allegretto,you",
+            "content2": "2024/02/21 en Shanghái",
+            "contactUs": "Contáctanos",
+            "github": "Repositorio del proyecto",
+            "githubContent": "¿Tienes algún problema? ¡Busca o abre una incidencia aquí!",
+            "zulip": "Comunidad de Zulip",
+            "zulipContent": "¡Únete a nuestra comunidad en Zulip!"
+        },
+        "donation": {
+            "title": "Donación",
+            "openCollective": "Open Collective",
+            "viaUSD": "Dona en USD mediante PayPal o tarjeta Visa.",
+            "afdian": "Afdian",
+            "viaCNY": "Dona en CNY mediante Alipay o WeChat Pay."
+        },
+        "paly": {
+            "previewWarning": "¿No te convence la voz de vista previa? Prueba las voces generadas por nuestra IA más reciente en Exportar audio."
+        },
+        "open": {
+            "config": "Importar proyecto",
+            "projectRMG": "Importar desde un proyecto del Generador de planos ferroviarios",
+            "invalidType": "¡Tipo de archivo no válido! Solo se aceptan archivos exportados desde el Anunciador ferroviario.",
+            "unknownError": "¡Se produjo un error desconocido al analizar el archivo subido! Inténtalo de nuevo."
+        },
+        "download": {
+            "config": "Exportar proyecto",
+            "image": "Exportar imagen",
+            "audio": "Exportar audio",
+            "format": "Formato",
+            "png": "PNG",
+            "svg": "SVG",
+            "scale": "Escala",
+            "disabledScaleOptions": "Algunas opciones de escala están deshabilitadas debido a las limitaciones del lienzo de tu navegador.",
+            "disabledScaleOptionsWorkarounds": "Algunas soluciones posibles incluyen generar la imagen desde SVG con esta herramienta de línea de comandos: ",
+            "shareInfo1": "Adjuntaré ",
+            "shareInfo2": " y su enlace cuando comparta esta imagen.",
+            "termsAndConditions": "Términos y condiciones",
+            "termsAndConditionsInfo": "Acepto los ",
+            "period": ".",
+            "confirm": "Descargar"
+        },
+        "settings": {
+            "title": "Configuración",
+            "crawl": {
+                "title": "Configuración de la pantalla desplazable",
+                "scale": "Escala"
+            },
+            "previewAudio": {
+                "title": "Voz de vista previa preferida",
+                "notModified": "Usar preferencia del estilo",
+                "shmetro-zh": "Metro de Shanghái (mandarín)",
+                "shmetro-en": "Metro de Shanghái (inglés)"
+            },
+            "telemetry": {
+                "title": "Telemetría",
+                "info": "Para ayudar a mejorar el Anunciador ferroviario y mantener motivados a los colaboradores para seguir mejorando el proyecto, se recopilan datos de uso anónimos mediante Google Analytics. Estos datos se utilizan únicamente para mejorar la experiencia de usuario y optimizar la funcionalidad de la herramienta, y nunca se comparten con terceros.",
+                "essential": "Básico",
+                "essentialTooltip": "Cambia esta configuración global en el Kit de planos ferroviarios",
+                "essentialInfo": "El Anunciador ferroviario recopila datos de uso esenciales que nos ayudan a comprender cómo y cuándo interactúan los usuarios con la herramienta. Ten la seguridad de que nunca se recopila información personal identificable ni datos de tus proyectos.",
+                "essentialLink": "Haz clic en este enlace para ver los campos detallados que Google Analytics puede recopilar.",
+                "additional": "Adicional",
+                "additionalInfo": "El Anunciador ferroviario también recopila datos sobre interacciones, como la creación de proyectos o la modificación de variantes, cuando introduces cambios. Estos datos adicionales también son anónimos y solo se utilizan para análisis estadísticos con el fin de mejorar la herramienta."
+            }
+        },
+        "audioTask": {
+            "title": "Tarea de audio",
+            "desc": "Nos comprometemos a generar los anuncios de estación más naturales posibles. Para lograrlo, realizamos un entrenamiento profundo basado en una gran cantidad de muestras. ¡Disfruta de anuncios de la más alta calidad impulsados por los últimos modelos de aprendizaje automático a gran escala!",
+            "note1": "Ten en cuenta que actualmente solo están disponibles los anuncios de estación de estilo Shanghái.",
+            "note2": "Debido a limitaciones de cómputo, ten paciencia después de enviar tu solicitud: intentamos procesar todas las solicitudes en un plazo de 7 días.",
+            "note3": "Descarga y guarda tus creaciones cuanto antes, ya que solo garantizamos el almacenamiento de los datos durante 30 días.",
+            "note4": "Para garantizar los mejores anuncios en inglés, reemplaza todas las partes en pinyin de 'station name pinyin' por caracteres chinos, por ejemplo '莘庄 University' en lugar de 'Xinzhuang University'.",
+            "audioNotSupported": "Tu navegador no admite la reproducción de audio. Se recomienda Chrome o Firefox.",
+            "loginFirst": "Inicia sesión primero para generar audio con IA.",
+            "topUp": "Recargar",
+            "table": {
+                "id": "ID",
+                "status": "Estado",
+                "createdAt": "Creado el",
+                "updatedAt": "Actualizado el",
+                "points": "Puntos",
+                "actions": "Acción"
+            },
+            "report1": "Si encuentras algún problema con los anuncios generados, ",
+            "report2": "crea una incidencia de GitHub. ",
+            "report3": "Te devolveremos todos tus puntos tras la confirmación.",
+            "freeInternet1": "Creemos en un Internet libre y abierto. También puedes ",
+            "freeInternet2": "descargar el texto sin formato",
+            "freeInternet3": " y usarlo con tu proveedor de audio preferido :)",
+            "redeem": {
+                "title": "Canjear tus puntos",
+                "desc": "Puedes canjear tus puntos para generar audio. Los códigos de canje se pueden comprar en los siguientes sitios:",
+                "input": "Introduce aquí tu código de canje",
+                "redeem": "Canjear"
+            },
+            "new": {
+                "title": "Nueva tarea",
+                "content1": "Esto creará una nueva tarea a partir del proyecto actual.",
+                "content2": "Los puntos estimados consumidos serán ",
+                "content3": "Los puntos reales utilizados dependen del servidor.",
+                "content4": "Puedes cancelar la tarea antes de que se procese para obtener la devolución completa de tus puntos.",
+                "create": "Crear una nueva tarea"
+            },
+            "status": {
+                "CANCELLED": "Cancelada",
+                "COMPLETED": "Completada",
+                "CREATED": "Creada",
+                "FAILED": "Fallida",
+                "PROCESSING": "Procesando"
+            }
+        },
+        "popoverBody": "Este es un entorno de pruebas donde probamos la última versión beta del Anunciador ferroviario.",
+        "popoverHeader": "¡Estás en el entorno {{environment}}!"
+    },
+    "stationVariants": {
+        "title": "Variantes de estación",
+        "baseVariant": "Variante base"
+    },
+    "welcome": {
+        "title": "Bienvenido al Anunciador ferroviario",
+        "desc": "¡Aquí puedes crear y generar pantallas desplazables y anuncios de línea personalizados!",
+        "steps": "🚇 Completa todo en solo 3 pasos",
+        "step1": "Importa tu obra desde el Generador de planos ferroviarios (arriba a la derecha)",
+        "step2": "Ajusta detalles como el lado de apertura de las puertas",
+        "step3": "Haz clic en «Reproducir» (arriba a la derecha) para escuchar los anuncios",
+        "start": "Hemos preparado un proyecto de ejemplo: ¡cierra esta ventana y empieza a explorar! :)"
+    },
+    "import": {
+        "title": "Importar proyecto del Generador de planos ferroviarios",
+        "goodToGo": "¡Todo listo! Importa esta obra del Generador de planos ferroviarios ahora.",
+        "routes": "Selecciona la ruta que deseas importar",
+        "services": "Selecciona el servicio que deseas importar",
+        "service": {
+            "local": "Tren local",
+            "express": "Tren expreso",
+            "direct": "Tren directo"
+        },
+        "import": "Importar"
+    },
+    "Cancel Task": "Cancelar tarea",
+    "Close": "Cerrar",
+    "Download Audio": "Descargar audio",
+    "Help": "Ayuda",
+    "Pause audio": "Pausar audio",
+    "Preview audio": "Previsualizar audio"
+}
